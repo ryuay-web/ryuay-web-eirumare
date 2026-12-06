@@ -91,6 +91,58 @@ Even soft lighting from the upper left, clean edges, nothing cut off by the imag
 | 대상 | 게임 도트 | 비고 |
 | --- | --- | --- |
 | 네이르 키 아트 | 480×270 (가로 확장 600) | 프롤로그 장면 도트판 |
-| 네이르 스프라이트 | 32×48 전후 | 포즈 시트 기준, 8포즈 → 사이 프레임 보간·부위 리깅 |
+| 네이르 스프라이트 | 48×72 전후 | 포즈 시트 기준, 8포즈 → 사이 프레임 보간·부위 리깅 |
 | 라무르 키 아트 | 480×270 (가로 확장 600) | 첫 조우 장면 도트판 |
 | 라무르 스프라이트 | 192×128 | 디자인 시트 측면도 기준, 날개·꼬리 부위 리깅 + 발광 마스크 |
+
+## 3. 배경 있는 일러스트 v2 (2026-12-06, 기준 이미지 반영)
+
+1·2절의 네이르 묘사는 v2로 대체한다. 모든 요청에 기준 이미지 `assets/raw/neir/neir_costume01_front_ref.png`와 팔레트 견본을 첨부한다.
+
+### 공통 머리말 v2
+
+```text
+Use the attached character image as the exact reference for NEIR's design, outfit, colors and for the art style itself (painterly semi-realistic fantasy rendering, line quality, face, level of detail). Keep that style in every image.
+World: an alien ocean planet with almost no land — endless calm sea, floating reefs and atolls, vast sky. Peaceful, ancient, slightly melancholic, never dark.
+Environment colors: calm deep ocean teal, cyan, pearl white, subtle gold (match the attached palette swatch). The environment is calm and slightly desaturated; living creatures are more vivid. NEIR's warm cream coat should stand out clearly against the cool sea.
+Light from the upper left, hue-shifted shading (warm highlights, cool shadows). Cyan glow is rare and meaningful, never decorative.
+Original designs only. No mermaids, no elves, no water spirits, no sea gods, no dragons. No text, no logo, no watermark, no UI.
+Wide landscape image, 3:2. Keep all key subjects inside the central horizontal band so it can be cropped to 16:9 and 20:9.
+```
+
+### NEIR 외형 문단 (기준 이미지 요약)
+
+```text
+NEIR: slender androgynous young adult, quiet observant expression. Silver-white wavy asymmetric hair with soft teal-tinted tips; translucent teal fin-like membranes instead of ears; teal eyes. Faint thin glowing line patterns on neck and wrists.
+Outfit: a worn, weathered cream long coat with torn asymmetric hems and gold wave embroidery near the hem, a gold compass-like brooch on the chest; layered navy inner garments and loose navy trousers; brown leather belts, a crossbody leather satchel with rolled scrolls; strings of sea-glass beads and a scallop shell hanging at the waist; lace-up leather boots.
+Rod (IRDEL): slender, pale ceramic-like segments joined by dark brass rings that interlock like key teeth, a small glowing cyan crystal at the tip.
+```
+
+### 3-1. 프롤로그 — 깨어남
+
+```text
+[공통 머리말 v2]
+[NEIR 외형 문단]
+Scene: dawn over a calm endless sea. On a small floating reef of wet dark stone, sea grass and pale coral, NEIR has just woken up and is sitting up, one hand on the stone, looking at a tiny ordinary fish in a shallow tide pool. The rod lies beside them. The line patterns on the neck glow very faintly as they look at the fish.
+Soft pink-gold dawn light, mist on the water, distant floating atolls on the horizon, a few early seabird-like fish gliding low. Wide shot; NEIR small but clearly readable in the frame. Quiet, the first breath of a new beginning.
+```
+
+### 3-2. 메인 — 바다 끝의 낚시
+
+```text
+[공통 머리말 v2]
+[NEIR 외형 문단]
+Scene: golden late afternoon. NEIR stands at the edge of a floating reef platform, casting the rod toward a vast calm sea; the line arcs through the air and the cyan crystal tip leaves a faint trail of light. The coat and hair move in a gentle sea wind.
+Below the clear water surface, faint shapes of small creatures gather near the reef. Far in the sky, hidden in soft clouds, the barely visible silhouette of a colossal gliding creature (only a hint, not the focus).
+Leave the upper middle of the sky relatively empty and calm (space for a title logo). Warm sunlight on NEIR against the cool teal sea; reflections on the water; sense of scale and peace.
+```
+
+### 3-3. 라무르 첫 조우 (v2)
+
+```text
+[공통 머리말 v2]
+[NEIR 외형 문단]
+Scene: golden late afternoon over an endless calm sea. A colossal ancient gliding creature (LAMUR) skims low over the water, as large as an island, passing just above the tiny floating reef where NEIR stands looking up, rod in hand, hair and coat blown by the wind of its passing.
+LAMUR: gentle whale-like head with small calm kind eyes; long body tapering into a ribbon-like tail; two pairs of huge translucent wing-fins blending manta ray and flying fish fins; back skin like weathered pearl-white and pale aqua porcelain with slate-blue shadows, ancient barnacle-like growths and faint spiral patterns; pale sky-blue underside; softly glowing cyan veins inside the translucent wing membranes.
+Its wingtips skim the sea, leaving long trails of mist and a faint glowing current line on the water; small schools of fish ride the air current around it. Calm, ancient, friendly presence — not a monster, not a dragon. Strong scale contrast; LAMUR rendered in the same painterly style as NEIR but with realistic weight and anatomy.
+```
