@@ -1,0 +1,703 @@
+{
+ "version": 1,
+ "entries": [
+  {
+   "id": "eirumare",
+   "name": "에이루마레",
+   "nameEn": "EIRUMARE",
+   "category": "세계",
+   "status": "확정",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "모든 해역과 생명의 흐름이 이어져 있던 근원의 이름.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "sernak",
+    "irkain",
+    "arnos"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "sernak",
+   "name": "세르낙",
+   "nameEn": "SERNAK",
+   "category": "사건",
+   "status": "확정",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "근원의 흐름이 나뉘었다고 전해지는 오래된 사건.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "eirumare",
+    "arnos",
+    "neir"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "arnos",
+   "name": "아르노스",
+   "nameEn": "ARNOS",
+   "category": "현상",
+   "status": "가칭",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "생물의 성장과 능력 발현이 정상적으로 일어나지 않는 특이 현상. 원인은 아직 모른다.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "sernak",
+    "arnos_reach",
+    "basal"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "arnos_reach",
+   "name": "결락해역",
+   "nameEn": "Nullflow Reaches",
+   "category": "장소",
+   "status": "가칭",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "아르노스가 일어나는 해역. 네이르가 깨어난 곳.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "arnos",
+    "ripple_colony"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "irkain",
+   "name": "이르카인",
+   "nameEn": "IRKAIN",
+   "category": "종족",
+   "status": "확정",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "흐름의 결을 읽던 종족이라는 기록이 남아 있다.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "neir",
+    "kyeolmun",
+    "irdel"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "neir",
+   "name": "네이르",
+   "nameEn": "NEIR",
+   "category": "인물",
+   "status": "확정",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "결락해역에서 깨어난 이. 이름 말고는 아무것도 기억하지 못한다.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "irkain",
+    "weavewright"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "weavewright",
+   "name": "결설자",
+   "nameEn": "Weavewright",
+   "category": "직능",
+   "status": "확정",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "생명의 흐름을 설계하던 이들을 부르던 말.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "irkain",
+    "neir"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "kyeolmun",
+   "name": "결문",
+   "nameEn": null,
+   "category": "신체",
+   "status": "확정",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "네이르의 목과 손목에 떠오르는 가는 빛의 무늬. 생물을 만나면 반응한다.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "irkain"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "irdel",
+   "name": "이르델",
+   "nameEn": "IRDEL",
+   "category": "도구",
+   "status": "가칭",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "낚싯대처럼 보이는 오래된 도구. 생물이 이상하게 잘 반응한다.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "irkain",
+    "irdel_forms"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "irdel_forms",
+   "name": "이르델의 형태",
+   "nameEn": null,
+   "category": "도구",
+   "status": "가칭",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "유인형·관측형·공명형·완충형·결속형. 기능을 되찾을 때마다 모양이 바뀐다.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "irdel"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "breathing_garden",
+   "name": "숨결의 정원",
+   "nameEn": "Breathing Garden",
+   "category": "공간",
+   "status": "확정",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "이르델이 만든 작은 생명 공간. 가능성을 드러내야 하는 생물만 머문다.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "irdel",
+    "awakening"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "observation_tank",
+   "name": "관측 수조",
+   "nameEn": null,
+   "category": "공간",
+   "status": "확정",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "데려온 생물이 헤엄치는 모습을 지켜보는 수조.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [],
+   "keeperNote": null
+  },
+  {
+   "id": "buffer_reach",
+   "name": "완충해역",
+   "nameEn": null,
+   "category": "공간",
+   "status": "확정",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "불안정한 생물을 잠시 보호하는 곳.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "unstable",
+    "restabilize"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "wild_reach",
+   "name": "자연 해역",
+   "nameEn": null,
+   "category": "공간",
+   "status": "확정",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "정원에 담을 수 없는 거대하고 오래된 생명이 사는 곳. 찾아가 관찰하고 기록한다.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "ancient_nine"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "basal",
+   "name": "기초형",
+   "nameEn": "Basal Form",
+   "category": "생명",
+   "status": "확정",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "아직 잠재력이 드러나지 않은 평범한 모습. 열등한 형태가 아니다.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "arnos",
+    "awakening"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "awakening",
+   "name": "잠재 발현",
+   "nameEn": "True Awakening",
+   "category": "진화",
+   "status": "확정",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "생물이 숨겨 두었던 가능성을 드러내는 일.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "basal",
+    "resonance"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "resonance",
+   "name": "공명",
+   "nameEn": "Resonance",
+   "category": "진화",
+   "status": "확정",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "생물과 생물, 생물과 환경 사이에 일어나는 특별한 반응.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "awakening"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "unstable",
+   "name": "불안정 발현종",
+   "nameEn": "Unstable Awakening",
+   "category": "상태",
+   "status": "확정",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "드러난 능력을 스스로 다루지 못하는 생물. 위험하지만 스스로도 괴로운 상태다.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "restabilize",
+    "buffer_reach"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "restabilize",
+   "name": "안정 재진화",
+   "nameEn": null,
+   "category": "진화",
+   "status": "확정",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "진화를 되돌리지 않고, 생물이 감당할 수 있는 새 방향을 스스로 찾게 돕는 과정.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "unstable"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "species_memory",
+   "name": "종의 기억",
+   "nameEn": null,
+   "category": "생명",
+   "status": "확정",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "개체의 추억이 아니라 종이 본래 지닌 설계와 가능성.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "eirumare"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "echo_fragment",
+   "name": "기억 파편",
+   "nameEn": "Echo Fragment",
+   "category": "기록",
+   "status": "확정",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "생물이 성장하며 남기는 오래된 기억의 조각.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "neir"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "ancient_nine",
+   "name": "고대 존재",
+   "nameEn": null,
+   "category": "존재",
+   "status": "확정",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "네이르가 잃어버린 기억 속에 있던 아홉 생명.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "lamur",
+    "vardun",
+    "serka",
+    "morkas",
+    "isera",
+    "numer",
+    "eruan",
+    "tirma",
+    "orse"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "lamur",
+   "name": "라무르",
+   "nameEn": "LAMUR",
+   "category": "고대 존재",
+   "status": "1차안",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "하늘과 수면 사이를 오가는 거대한 활공 생물.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "ancient_nine"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "vardun",
+   "name": "바르둔",
+   "nameEn": "VARDUN",
+   "category": "고대 존재",
+   "status": "1차안",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "등에 암초를 진 거대한 생물. 네이르를 보자 몸을 돌렸다.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "ancient_nine"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "serka",
+   "name": "세르카",
+   "nameEn": "SERKA",
+   "category": "고대 존재",
+   "status": "1차안",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "거울처럼 빛나는 거대한 가오리.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "ancient_nine"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "morkas",
+   "name": "모르카스",
+   "nameEn": "MORKAS",
+   "category": "고대 존재",
+   "status": "1차안",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "깊은 해역에 오래 머무는 고대 생물.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "ancient_nine"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "isera",
+   "name": "이세라",
+   "nameEn": "ISERA",
+   "category": "고대 존재",
+   "status": "1차안",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "오로라처럼 빛나는 거대한 해파리.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "ancient_nine"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "numer",
+   "name": "누메르",
+   "nameEn": "NUMER",
+   "category": "고대 존재",
+   "status": "1차안",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "산호와 생명체가 하나가 된 존재. 오래된 기록을 품고 있다.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "ancient_nine"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "eruan",
+   "name": "에루안",
+   "nameEn": "ERUAN",
+   "category": "고대 존재",
+   "status": "1차안",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "바다와 하늘을 오가며 무언가를 지켜보는 존재.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "ancient_nine"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "tirma",
+   "name": "티르마",
+   "nameEn": "TIRMA",
+   "category": "고대 존재",
+   "status": "1차안",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "수많은 생물이 함께 사는 살아 있는 정원.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "ancient_nine"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "orse",
+   "name": "오르세",
+   "nameEn": "ORSE",
+   "category": "고대 존재",
+   "status": "1차안",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "별과 성운처럼 빛나는 거대한 존재.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "ancient_nine",
+    "eirumare"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "ripple_colony",
+   "name": "잔물결 군락",
+   "nameEn": null,
+   "category": "해역",
+   "status": "1차안",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "얕고 잔잔한 시작 해역.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "arnos_reach"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "glass_coral",
+   "name": "유리산호 군락",
+   "nameEn": null,
+   "category": "해역",
+   "status": "1차안",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "투명한 산호가 빛을 되비추는 해역.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [],
+   "keeperNote": null
+  },
+  {
+   "id": "floating_meadow",
+   "name": "부유초원",
+   "nameEn": null,
+   "category": "해역",
+   "status": "1차안",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "수면 위로 거대한 식물이 자라는 해역.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [],
+   "keeperNote": null
+  },
+  {
+   "id": "moonlight_reach",
+   "name": "월광 해역",
+   "nameEn": null,
+   "category": "해역",
+   "status": "1차안",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "밤마다 빛나는 생물이 모이는 해역.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [],
+   "keeperNote": null
+  },
+  {
+   "id": "mirror_reach",
+   "name": "거울 해역",
+   "nameEn": null,
+   "category": "해역",
+   "status": "1차안",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "물과 빛의 경계가 흐린 해역.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [],
+   "keeperNote": null
+  },
+  {
+   "id": "deep_void",
+   "name": "심층 공백역",
+   "nameEn": null,
+   "category": "해역",
+   "status": "1차안",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "근원의 원리가 거의 닿지 않는 곳. 수심과는 관계없다.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [
+    "arnos"
+   ],
+   "keeperNote": null
+  },
+  {
+   "id": "nebula_reach",
+   "name": "성운 해역",
+   "nameEn": null,
+   "category": "해역",
+   "status": "1차안",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "공간의 흐름이 이상하게 뒤틀린 해역.",
+     "unlock": "discover"
+    }
+   ],
+   "related": [],
+   "keeperNote": null
+  }
+ ]
+}

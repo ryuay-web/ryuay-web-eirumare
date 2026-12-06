@@ -1,0 +1,21 @@
+@font-face { font-family: 'Galmuri11'; src: url('../assets/fonts/Galmuri11.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Galmuri11'; src: url('../assets/fonts/Galmuri11-Bold.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+:root { --navy: #0a1024; --deep: #111a3a; --teal: #4fc8d8; --cream: #fff1d6; --dim: #9fb0d8; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--navy); color: var(--cream); overflow: hidden;
+  font: 13px/1.5 Galmuri11, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; -webkit-tap-highlight-color: transparent; user-select: none; }
+#stage { position: fixed; inset: 0; display: grid; place-items: center;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+#game canvas { display: block; image-rendering: pixelated; image-rendering: crisp-edges; }
+#ui { position: absolute; pointer-events: none; }
+#ui > * { pointer-events: auto; }
+.title { position: absolute; left: 0; right: 0; top: 30%; text-align: center; }
+.title h1 { margin: 0; font-size: 2.6em; font-weight: 700; letter-spacing: 0.12em; color: var(--cream);
+  text-shadow: 0 0 0 transparent, 2px 2px 0 #0b1a3e, 0 0 12px rgba(111, 192, 255, .55); }
+.title p { margin: .3em 0 0; color: #cfe8ff; letter-spacing: .08em; }
+.ver { position: absolute; left: 0; right: 0; bottom: 4%; text-align: center; color: var(--dim); font-size: .9em; }
+.tap { position: absolute; left: 0; right: 0; bottom: 18%; text-align: center; color: var(--cream); animation: blink 2.4s ease-in-out infinite; }
+.toast { position: absolute; left: 8%; right: 8%; bottom: 26%; padding: .6em .8em; text-align: center;
+  background: rgba(10, 16, 36, .88); border: 2px solid var(--teal); }
+@keyframes blink { 50% { opacity: .45; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

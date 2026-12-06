@@ -1,0 +1,32 @@
+{
+  "name": "eirumare",
+  "version": "0.0.1",
+  "description": "EIRUMARE — 잊힌 바다의 마지막 관리자",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ryuay-web/ryuay-web-eirumare.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ryuay-web/ryuay-web-eirumare/issues"
+  },
+  "homepage": "https://github.com/ryuay-web/ryuay-web-eirumare#readme",
+  "dependencies": {
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "type": "module"
+}

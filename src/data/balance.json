@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "note": "초기 테스트 수치. docs/GAME_DESIGN.md 6·8·10·11절 기준",
+  "logicalSize": { "width": 360, "height": 640 },
+  "fishing": {
+    "baseCycleSec": 6,
+    "minCycleSec": 3,
+    "cycleDecayPerLevel": 0.94,
+    "revealSec": { "common": [0.5, 1.0], "legend": [2.0, 3.0], "mystery": [3.0, 4.0] }
+  },
+  "rarity": [
+    { "id": "common", "weight": 65 },
+    { "id": "uncommon", "weight": 23 },
+    { "id": "rare", "weight": 9 },
+    { "id": "epic", "weight": 2.5 },
+    { "id": "legend", "weight": 0.45 },
+    { "id": "mystery", "weight": 0.05 }
+  ],
+  "variantTiers": [
+    { "id": "base", "weight": 90, "variants": [] },
+    { "id": "color", "weight": 8, "variants": ["albino", "melanin", "gold", "silver"] },
+    { "id": "pattern", "weight": 1.9, "variants": ["aurora", "translucent", "luminous"] },
+    { "id": "ultra", "weight": 0.1, "variants": ["prism"] }
+  ],
+  "rod": { "minLevel": 1, "maxLevel": 10, "costBase": 100, "costGrowth": 1.45, "rewardBase": 10, "rewardGrowth": 1.12, "successRate": 1 },
+  "offline": { "maxHours": 8 },
+  "growth": { "stagesMin": { "juvenile": 0, "growing": 30, "adult": 180, "complete": 720 } },
+  "aquarium": { "maxVisible": 20 },
+  "save": { "metaKey": "eirumare_meta_v1", "dbName": "eirumare", "backupPrefix": "EIRU1." }
+}
