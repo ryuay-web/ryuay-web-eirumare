@@ -2,8 +2,11 @@
   "version": 1,
   "note": "초기 테스트 수치. docs/GAME_DESIGN.md 6·8·10·11절 기준",
   "logicalSize": {
-    "width": 360,
-    "height": 640
+    "height": 270,
+    "safeWidth": 480,
+    "worldWidth": 600,
+    "uiFontPx": 9,
+    "fontGridPx": 12
   },
   "fishing": {
     "baseCycleSec": 6,

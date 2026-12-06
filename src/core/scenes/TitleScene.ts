@@ -1,5 +1,6 @@
 import Phaser from 'phaser';
 import { BAL } from '../../data';
+import { onFit, onStageTap } from '../stage';
 
 // 0단계 임시 타이틀: 코드로 그린 임시 배경(_tmp). 마스터 에셋 승인 후 교체한다.
 const BANDS = ['#060a1c', '#0a1230', '#0e1a42', '#122454', '#163066', '#1a3c78', '#1f4a8a', '#25589a'];
@@ -12,7 +13,7 @@ export class TitleScene extends Phaser.Scene {
   constructor() { super('Title'); }
 
   create(): void {
-    const { width: W, height: H } = BAL.logicalSize;
+    const { worldWidth: W, height: H } = BAL.logicalSize;
     const g = this.add.graphics();
     const bh = Math.ceil(H / BANDS.length);
     BANDS.forEach((c, i) => {
@@ -23,7 +24,7 @@ export class TitleScene extends Phaser.Scene {
     });
     this.beam = this.add.graphics();
     this.dots = this.add.graphics();
-    for (let i = 0; i < 70; i++) this.motes.push({ x: Math.random() * W, y: Math.random() * H, v: 4 + Math.random() * 10, p: Math.random() * 6 });
+    for (let i = 0; i < 90; i++) this.motes.push({ x: Math.random() * W, y: Math.random() * H, v: 4 + Math.random() * 10, p: Math.random() * 6 });
 
     const ui = document.getElementById('ui')!;
     ui.innerHTML = `
@@ -34,11 +35,13 @@ export class TitleScene extends Phaser.Scene {
     const tap = () => { if (gone) return; gone = true; ui.innerHTML = ''; this.scene.start('Fishing'); };
     ui.querySelector('.tap')?.addEventListener('pointerdown', tap);
     ui.querySelector('.title')?.addEventListener('pointerdown', tap);
-    this.input.once('pointerdown', tap);
+    const offTap = onStageTap(tap);
+    const offFit = onFit((f) => this.cameras.main.setScroll(f.scrollX, 0));
+    this.events.once('shutdown', () => { offTap(); offFit(); });
   }
 
   update(time: number, delta: number): void {
-    const { width: W, height: H } = BAL.logicalSize;
+    const { worldWidth: W, height: H } = BAL.logicalSize;
     const t = time / 1000;
     this.beam.clear();
     const cx = W / 2;

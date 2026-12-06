@@ -8,6 +8,7 @@ import { FishingHud } from '../../ui/fishingHud';
 import { drawFishingBg, LAYOUT } from '../../rendering/tmp/fishingBg';
 import { makeNeir, type Pose } from '../../rendering/tmp/neir';
 import { makeTmpSprite } from '../../rendering/tmp/creatures';
+import { onFit, onStageTap } from '../stage';
 
 const RARITY_COLOR = new Map(BAL.rarity.map((r) => [r.id, Phaser.Display.Color.HexStringToColor(r.color).color]));
 const POSES: Pose[] = ['idle', 'cast1', 'cast2', 'reel', 'bite'];
@@ -32,7 +33,7 @@ export class FishingScene extends Phaser.Scene {
   constructor() { super('Fishing'); }
 
   create(): void {
-    const { width: W, height: H } = BAL.logicalSize;
+    const { worldWidth: W, height: H } = BAL.logicalSize;
     const col = services().collection;
     if (!this.textures.exists('bg_ripple_colony_tmp')) this.textures.addCanvas('bg_ripple_colony_tmp', drawFishingBg(W, H));
     this.add.image(0, 0, 'bg_ripple_colony_tmp').setOrigin(0);
@@ -43,7 +44,7 @@ export class FishingScene extends Phaser.Scene {
     }
     this.neir = this.add.image(LAYOUT.neirX, LAYOUT.feetY - 47, 'neir_idle_tmp').setOrigin(0);
     this.glow = this.add.graphics();
-    this.catchImg = this.add.image(W / 2, 172, '__DEFAULT').setVisible(false);
+    this.catchImg = this.add.image(LAYOUT.revealX, LAYOUT.revealY, '__DEFAULT').setVisible(false);
     this.fx = this.add.graphics();
     for (let i = 0; i < 40; i++) this.shimmer.push({ x: Math.random() * W, y: LAYOUT.horizon + 4 + Math.random() * (H - LAYOUT.horizon), l: 1 + Math.floor(Math.random() * 4), p: Math.random() * 6 });
 
@@ -74,15 +75,16 @@ export class FishingScene extends Phaser.Scene {
     col.events.on('saveError', (e) => this.hud.setSave(false, `저장 실패: ${e.message}`));
     col.events.on('commit', () => this.hud.setCurrency(col.meta.currency));
 
-    this.input.on('pointerdown', (p: Phaser.Input.Pointer) => {
+    const offTap = onStageTap((_x, y) => {
       const s = this.machine.state;
       if (s === 'REELING' || s === 'REVEAL') this.machine.skip();
       else if (s === 'COMPLETE' && !this.auto.enabled) this.machine.finish();
-      else if (s === 'IDLE' && p.y > LAYOUT.horizon) this.machine.start();
+      else if (s === 'IDLE' && y > LAYOUT.horizon) this.machine.start();
     });
+    const offFit = onFit((f) => this.cameras.main.setScroll(f.scrollX, 0));
     const vis = () => this.auto.setActive(document.visibilityState === 'visible');
     document.addEventListener('visibilitychange', vis);
-    this.events.once('shutdown', () => document.removeEventListener('visibilitychange', vis));
+    this.events.once('shutdown', () => { document.removeEventListener('visibilitychange', vis); offTap(); offFit(); });
   }
 
   private pressFish(): void {
@@ -136,7 +138,7 @@ export class FishingScene extends Phaser.Scene {
     // 물결 반짝임
     for (const p of this.shimmer) {
       const a = Math.sin(t * 1.4 + p.p);
-      if (a > 0.3) g.fillStyle(0xf0fff8, a * 0.6).fillRect(Math.round((p.x + t * 3) % 360), Math.round(p.y), p.l, 1);
+      if (a > 0.3) g.fillStyle(0xf0fff8, a * 0.6).fillRect(Math.round((p.x + t * 3) % BAL.logicalSize.worldWidth), Math.round(p.y), p.l, 1);
     }
     // 동심원 물결
     for (const r of this.ripples) {
@@ -192,8 +194,8 @@ export class FishingScene extends Phaser.Scene {
     if (showCatch && this.revealSprite && m.result) {
       const rs = this.revealSprite;
       const k = s === 'COMPLETE' ? 1 : Math.min(1, u / 0.45);
-      const sc = rs.w * 2 > 200 ? 1 : 2;
-      const x = Phaser.Math.Linear(BX - 14, 180, k), y = Phaser.Math.Linear(BY, 172, k) - Math.sin(k * Math.PI) * 22;
+      const sc = rs.w * 2 > 200 || rs.h * 2 > 110 ? 1 : 2;
+      const x = Phaser.Math.Linear(BX - 14, LAYOUT.revealX, k), y = Phaser.Math.Linear(BY, LAYOUT.revealY, k) - Math.sin(k * Math.PI) * 16;
       const lit = s === 'COMPLETE' || u > 0.5;
       const fr = Math.floor(t * 6) % 4;
       this.catchImg.setTexture(lit ? `${rs.key}_${fr}` : `${rs.key}_sil`).setScale(sc).setPosition(Math.round(x), Math.round(y + Math.sin(t * 3) * 1.5)).setVisible(true);
