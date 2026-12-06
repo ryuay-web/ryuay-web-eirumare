@@ -46,7 +46,7 @@
    "name": "아르노스",
    "nameEn": "ARNOS",
    "category": "현상",
-   "status": "가칭",
+   "status": "확정",
    "stages": [
     {
      "level": "fragment",
@@ -64,13 +64,13 @@
   {
    "id": "arnos_reach",
    "name": "결락해역",
-   "nameEn": "Nullflow Reaches",
+   "nameEn": "Lapsewater Reaches",
    "category": "장소",
-   "status": "가칭",
+   "status": "잠정",
    "stages": [
     {
      "level": "fragment",
-     "text": "아르노스가 일어나는 해역. 네이르가 깨어난 곳.",
+     "text": "아르노스가 일어나는 넓은 지역. 네이르가 깨어난 곳.",
      "unlock": "discover"
     }
    ],
@@ -161,7 +161,7 @@
    "name": "이르델",
    "nameEn": "IRDEL",
    "category": "도구",
-   "status": "가칭",
+   "status": "확정",
    "stages": [
     {
      "level": "fragment",
@@ -180,7 +180,7 @@
    "name": "이르델의 형태",
    "nameEn": null,
    "category": "도구",
-   "status": "가칭",
+   "status": "잠정",
    "stages": [
     {
      "level": "fragment",
@@ -425,7 +425,7 @@
    "name": "라무르",
    "nameEn": "LAMUR",
    "category": "고대 존재",
-   "status": "1차안",
+   "status": "잠정",
    "stages": [
     {
      "level": "fragment",
@@ -434,7 +434,8 @@
     }
    ],
    "related": [
-    "ancient_nine"
+    "ancient_nine",
+    "arnos_reach"
    ],
    "keeperNote": null
   },
@@ -443,7 +444,7 @@
    "name": "바르둔",
    "nameEn": "VARDUN",
    "category": "고대 존재",
-   "status": "1차안",
+   "status": "잠정",
    "stages": [
     {
      "level": "fragment",
@@ -452,7 +453,8 @@
     }
    ],
    "related": [
-    "ancient_nine"
+    "ancient_nine",
+    "glass_coral"
    ],
    "keeperNote": null
   },
@@ -461,7 +463,7 @@
    "name": "세르카",
    "nameEn": "SERKA",
    "category": "고대 존재",
-   "status": "1차안",
+   "status": "잠정",
    "stages": [
     {
      "level": "fragment",
@@ -470,7 +472,8 @@
     }
    ],
    "related": [
-    "ancient_nine"
+    "ancient_nine",
+    "mirror_reach"
    ],
    "keeperNote": null
   },
@@ -479,7 +482,7 @@
    "name": "모르카스",
    "nameEn": "MORKAS",
    "category": "고대 존재",
-   "status": "1차안",
+   "status": "잠정",
    "stages": [
     {
      "level": "fragment",
@@ -488,7 +491,8 @@
     }
    ],
    "related": [
-    "ancient_nine"
+    "ancient_nine",
+    "deep_void"
    ],
    "keeperNote": null
   },
@@ -497,7 +501,7 @@
    "name": "이세라",
    "nameEn": "ISERA",
    "category": "고대 존재",
-   "status": "1차안",
+   "status": "잠정",
    "stages": [
     {
      "level": "fragment",
@@ -506,7 +510,8 @@
     }
    ],
    "related": [
-    "ancient_nine"
+    "ancient_nine",
+    "moonlight_reach"
    ],
    "keeperNote": null
   },
@@ -515,7 +520,7 @@
    "name": "누메르",
    "nameEn": "NUMER",
    "category": "고대 존재",
-   "status": "1차안",
+   "status": "잠정",
    "stages": [
     {
      "level": "fragment",
@@ -524,7 +529,8 @@
     }
    ],
    "related": [
-    "ancient_nine"
+    "ancient_nine",
+    "glass_coral"
    ],
    "keeperNote": null
   },
@@ -533,11 +539,11 @@
    "name": "에루안",
    "nameEn": "ERUAN",
    "category": "고대 존재",
-   "status": "1차안",
+   "status": "잠정",
    "stages": [
     {
      "level": "fragment",
-     "text": "바다와 하늘을 오가며 무언가를 지켜보는 존재.",
+     "text": "비와 안개를 따라 해역을 떠도는 거대한 존재. 무언가를 지켜보고 있다.",
      "unlock": "discover"
     }
    ],
@@ -551,16 +557,17 @@
    "name": "티르마",
    "nameEn": "TIRMA",
    "category": "고대 존재",
-   "status": "1차안",
+   "status": "잠정",
    "stages": [
     {
      "level": "fragment",
-     "text": "수많은 생물이 함께 사는 살아 있는 정원.",
+     "text": "등 위에 초원이 자라는 거대한 생물. 수많은 생물이 함께 산다.",
      "unlock": "discover"
     }
    ],
    "related": [
-    "ancient_nine"
+    "ancient_nine",
+    "floating_meadow"
    ],
    "keeperNote": null
   },
@@ -569,7 +576,7 @@
    "name": "오르세",
    "nameEn": "ORSE",
    "category": "고대 존재",
-   "status": "1차안",
+   "status": "잠정",
    "stages": [
     {
      "level": "fragment",
@@ -579,20 +586,21 @@
    ],
    "related": [
     "ancient_nine",
-    "eirumare"
+    "eirumare",
+    "nebula_reach"
    ],
    "keeperNote": null
   },
   {
    "id": "ripple_colony",
    "name": "잔물결 군락",
-   "nameEn": null,
+   "nameEn": "Ripplefold Shallows",
    "category": "해역",
-   "status": "1차안",
+   "status": "잠정",
    "stages": [
     {
      "level": "fragment",
-     "text": "얕고 잔잔한 시작 해역.",
+     "text": "결락해역 안의 얕고 잔잔한 시작 해역.",
      "unlock": "discover"
     }
    ],
@@ -604,9 +612,9 @@
   {
    "id": "glass_coral",
    "name": "유리산호 군락",
-   "nameEn": null,
+   "nameEn": "Glassbloom Reef",
    "category": "해역",
-   "status": "1차안",
+   "status": "잠정",
    "stages": [
     {
      "level": "fragment",
@@ -620,9 +628,9 @@
   {
    "id": "floating_meadow",
    "name": "부유초원",
-   "nameEn": null,
+   "nameEn": "Driftfrond Meadow",
    "category": "해역",
-   "status": "1차안",
+   "status": "잠정",
    "stages": [
     {
      "level": "fragment",
@@ -636,9 +644,9 @@
   {
    "id": "moonlight_reach",
    "name": "월광 해역",
-   "nameEn": null,
+   "nameEn": "Moonstill Waters",
    "category": "해역",
-   "status": "1차안",
+   "status": "잠정",
    "stages": [
     {
      "level": "fragment",
@@ -652,9 +660,9 @@
   {
    "id": "mirror_reach",
    "name": "거울 해역",
-   "nameEn": null,
+   "nameEn": "Twinlight Reach",
    "category": "해역",
-   "status": "1차안",
+   "status": "잠정",
    "stages": [
     {
      "level": "fragment",
@@ -668,9 +676,9 @@
   {
    "id": "deep_void",
    "name": "심층 공백역",
-   "nameEn": null,
+   "nameEn": "Unflow Deep",
    "category": "해역",
-   "status": "1차안",
+   "status": "잠정",
    "stages": [
     {
      "level": "fragment",
@@ -686,9 +694,9 @@
   {
    "id": "nebula_reach",
    "name": "성운 해역",
-   "nameEn": null,
+   "nameEn": "Starsilt Expanse",
    "category": "해역",
-   "status": "1차안",
+   "status": "잠정",
    "stages": [
     {
      "level": "fragment",
@@ -704,11 +712,11 @@
    "name": "물방울",
    "nameEn": null,
    "category": "재화",
-   "status": "가칭",
+   "status": "잠정",
    "stages": [
     {
      "level": "fragment",
-     "text": "낚시와 발견으로 모이는 작은 빛의 물방울. 이르델이 기능을 되찾는 데 쓰인다.",
+     "text": "낚시와 발견으로 모이는 작은 빛의 물방울. 이르델의 기능 회복과 여러 해금에 쓰인다.",
      "unlock": "start"
     }
    ],

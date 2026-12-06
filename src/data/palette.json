@@ -1,0 +1,52 @@
+{
+  "version": "1.1",
+  "note": "docs/COLOR_BIBLE.md v1.1의 색상 토큰. 같은 HEX는 이 토큰을 참조한다.",
+  "global": {
+    "abyss_navy": "#10283D",
+    "deep_current": "#163B4A",
+    "ocean_teal": "#176C78",
+    "living_teal": "#2C8F8A",
+    "eternal_cyan": "#54C9D4",
+    "soft_cyan": "#A7E8E4",
+    "pearl_white": "#E8F3EF",
+    "warm_pearl": "#F4EBDD",
+    "origin_gold": "#DDBB79",
+    "mystic_violet": "#8179B8",
+    "shadow_ink": "#091722",
+    "mist_blue": "#A8C3C6"
+  },
+  "glow": {
+    "origin": ["#F6FFFC", "#B6FFF1", "#54C9D4", "#258F9C"],
+    "life": ["#F3FFE9", "#BFF2C9", "#6ED9A0", "#2B9B80"],
+    "memory": ["#FFF4D8", "#E8C98D", "#B9A6E7", "#7868B7"],
+    "stabilize": ["#F0F8FF", "#BFD9F2", "#7FA9D9", "#4A6FA0"],
+    "unstable": ["#FFF0FA", "#E7A1D9", "#B76ACB", "#65418C"]
+  },
+  "ui": {
+    "bg": "#10283D",
+    "panel": "#19394C",
+    "panel2": "#234B5A",
+    "text": "#E8F3EF",
+    "text2": "#A8C3C6",
+    "active": "#F4EBDD",
+    "discovery": "#DDBB79",
+    "disabled": "#93A6B1",
+    "alert": "#E79AC6",
+    "recovery": "#75CDA9",
+    "divider": "#365464"
+  },
+  "neir": {
+    "hair": "#DCE6E0",
+    "hair_shadow": "#9FB5B6",
+    "skin": "#E9D2BF",
+    "skin_shadow": "#A9C4BE",
+    "coat": "#3A5A78",
+    "coat_secondary": "#4F8A8C",
+    "trim": "#C9DCCF",
+    "ornament": "#C9A66D",
+    "iris_outer": "#2C8F8A",
+    "iris_inner": "#DDBB79",
+    "outline": "#22344A",
+    "kyeolmun": "glow.origin"
+  }
+}

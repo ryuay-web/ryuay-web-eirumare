@@ -8,6 +8,7 @@
 - GPT 가로 이미지는 3:2로 나온다. 중요한 요소는 가운데 가로 띠 안에 두게 했고, 게임에서는 16:9~20:9로 잘라 쓴다.
 - 시트는 단색 #FF00FF 배경. 발광·물보라가 실루엣 밖으로 번지면 도트화할 때 배경과 섞이므로 시트에서는 빼고, 발광은 몸 안쪽에만 둔다.
 - 결과 이미지를 그대로 Claude에게 올린다. 원본은 `assets/raw/<분류>/`에 보관한다.
+- 색 기준: `docs/COLOR_BIBLE.md` v1.1. GPT는 HEX를 정확히 따르지 않으므로 첫 프롬프트에 `docs/img/palette_ref.png`(팔레트 견본)를 함께 올린다. 최종 색은 도트화할 때 토큰에 맞춘다.
 - '(제안)' 표시는 확정 전 디자인. 사용자가 확정하면 DECISIONS.md와 WORLD.md에 반영한다.
 
 ## 공통 스타일 문단 (모든 프롬프트 앞에 붙는다)
@@ -15,13 +16,13 @@
 ```text
 Semi-realistic cinematic fantasy illustration, painterly but with clean readable shapes and strong silhouettes.
 Alien ocean world with almost no land: endless calm sea, floating reefs and atolls, vast sky. Peaceful, ancient, slightly melancholic mood, not dark.
-Palette: deep navy, sea teal, warm cream and soft gold light, hue-shifted shading (warm highlights, cool shadows). Light from the upper left.
+Palette: deep ocean teal, cyan, pearl white and subtle gold (match the attached palette swatch). Calm, deep environment; creatures more vivid than the environment. Hue-shifted shading (warm highlights, cool shadows). Light from the upper left. Cyan glow is rare and meaningful, never decorative.
 Original designs only. No mermaids, no elves, no water spirits, no sea gods, no dragons. No text, no logo, no watermark, no UI.
 ```
 
 ## 1. 주인공 네이르 (NEIR)
 
-설정 근거: WORLD.md 6·7절, 이르델 9절. 성별 미정이라 중성적으로 요청한다. 머리색은 (제안) 바다유리 청록.
+설정 근거: WORLD.md 6·7절, 이르델 9절, COLOR_BIBLE 4절. 성별 미정이라 중성적으로 요청한다. 색은 v1.1 네이르 팔레트(잠정): 진주빛 머리, 청록 반사광 피부, 청회색 남색 외투.
 
 ### 1-1. 키 아트 (프롤로그: 깨어난 관리자)
 
@@ -30,9 +31,9 @@ Original designs only. No mermaids, no elves, no water spirits, no sea gods, no 
 Wide landscape key art, 3:2. Keep the subject and key elements inside the central horizontal band so the image can be cropped to 16:9 and 20:9.
 Dawn over a calm endless sea. On a small floating reef with wet dark stone, sea grass and pale coral, a small humanoid figure has just woken up and is sitting up, looking at a tiny ordinary fish in a tide pool beside them.
 The character (NEIR): small, slender, androgynous young adult, quiet and observant expression, not heroic or godlike.
-Skin with a subtle teal sheen. Instead of ears: thin translucent fin-like membranes swept back from the sides of the head (not pointed elf ears). Eyes with two concentric irises.
-Very faint thin glowing line patterns on the neck, collarbones and wrists, softly lighting up in teal as they look at the fish.
-Asymmetric hair that flows like a wave, sea-glass teal color. An old worn ocean-explorer long coat in deep navy and teal, mixed with ancient designer garments; asymmetric hem like a wave; small shells and glass beads hanging at the waist.
+Light skin with cool teal-tinted shadows (a subtle teal sheen, not blue skin). Instead of ears: thin translucent fin-like membranes swept back from the sides of the head (not pointed elf ears). Eyes with two concentric irises.
+Very faint thin glowing line patterns on the neck, collarbones and wrists, softly lighting up in cyan as they look at the fish. Eyes: outer iris teal with an inner thin gold ring.
+Asymmetric hair that flows like a wave, pale pearl / sea-foam white with soft grey-teal shadows. An old worn ocean-explorer long coat in slate navy blue (clearly lighter and bluer than the dark sea), teal secondary panels, pale sea-glass trim and lining, small antique gold ornaments; mixed with ancient designer garments; asymmetric hem like a wave; small shells and glass beads hanging at the waist. The bright hair and the darker coat must read clearly against both sky and sea.
 Lying next to them: a slender ancient instrument that looks like a fishing rod, made of pale ceramic-like segments and dark metal rings that interlock like key teeth, a faint cyan light at the tip.
 Vast sky with soft clouds, distant floating atolls on the horizon, gentle light on the water. Wide shot, the figure small in the frame, strong sense of scale and quiet.
 ```
@@ -59,9 +60,9 @@ Leave clear space around each pose; the rod and coat hem must not overlap other 
 
 ## 2. 고대 존재 01 라무르 (LAMUR)
 
-설정 근거: WORLD.md 8절 — 유영 계열, 우호, 하늘과 수면 사이를 오가는 거대 활공형 생물, 네이르와 가장 오래 함께한 존재. 아래 외형은 (제안). ART_BIBLE 4절 고대종 조건 중 독창적 실루엣·특수 피부 재질·반투명 조직·내부 발광 구조·주변 입자·환경 상호작용을 충족하도록 잡았다.
+설정 근거: WORLD.md 8절(잠정) — 유영 계열, 우호, 결락해역 상공의 거대 활공 생물, 세르낙 때 네이르를 태우고 분리의 선을 그은 존재. 항적에서 끊긴 해류가 잠시 이어진다. 색은 COLOR_BIBLE 5절. ART_BIBLE 4절 고대종 조건 중 독창적 실루엣·특수 피부 재질·반투명 조직·내부 발광 구조·주변 입자·환경 상호작용을 충족하도록 잡았다.
 
-(제안) 외형: 섬만 한 크기의 활공 생물. 고래처럼 부드러운 머리와 길게 가늘어지는 몸, 가오리와 날치를 섞은 두 쌍의 반투명 날개지느러미. 등은 풍화된 상아·도자기 같은 피부에 오래된 따개비 모양 성장물과 나선 무늬, 배는 하늘색. 날개막 안에 청록 발광 혈관. 날개 끝이 수면을 스치면 물안개가 길게 남고, 작은 물고기 떼가 기류를 타고 함께 난다. 눈은 작고 온화하다.
+외형(잠정): 섬만 한 크기의 활공 생물. 고래처럼 부드러운 머리와 길게 가늘어지는 몸, 가오리와 날치를 섞은 두 쌍의 반투명 날개지느러미. 등은 진주빛·연한 물빛 도자기 같은 피부에 오래된 따개비 모양 성장물과 나선 무늬, 그림자는 청회색(#527F9D), 배는 하늘색. 날개막 안에 청록 발광 혈관. 날개 끝이 수면을 스친 자리에 물안개와 함께 빛나는 해류 자국(항적)이 남고, 작은 물고기 떼가 기류를 타고 함께 난다. 눈은 작고 온화하다.
 
 ### 2-1. 키 아트 (첫 조우)
 
@@ -69,8 +70,8 @@ Leave clear space around each pose; the rod and coat hem must not overlap other 
 [공통 스타일 문단]
 Wide landscape key art, 3:2. Keep the creature and the small figure inside the central horizontal band so the image can be cropped to 16:9 and 20:9.
 Golden late afternoon over an endless calm sea. A colossal ancient gliding creature (LAMUR) skims low over the water surface, as large as an island, passing above a tiny floating reef where a small humanoid figure in a navy coat looks up at it.
-LAMUR design: gentle whale-like head with small calm kind eyes; long body tapering into a ribbon-like tail; two pairs of huge translucent wing-fins, a blend of manta ray and flying fish fins; back skin like weathered ivory porcelain and pale stone, with ancient barnacle-like growths and faint spiral patterns; pale sky-blue underside; softly glowing teal veins inside the translucent wing membranes.
-Its wingtips skim the sea and leave long trails of mist and spray; small schools of fish ride the air current around it. Calm, ancient, friendly presence, not a monster, not a dragon.
+LAMUR design: gentle whale-like head with small calm kind eyes; long body tapering into a ribbon-like tail; two pairs of huge translucent wing-fins, a blend of manta ray and flying fish fins; back skin like weathered pearl-white and pale aqua porcelain, slate-blue shadows, with ancient barnacle-like growths and faint spiral patterns; pale sky-blue underside; softly glowing cyan veins inside the translucent wing membranes.
+Its wingtips skim the sea and leave long trails of mist and a faint glowing current line on the water; small schools of fish ride the air current around it. Calm, ancient, friendly presence, not a monster, not a dragon.
 Strong scale contrast between the creature and the small figure. Soft clouds, warm light, reflections on the water.
 ```
 
