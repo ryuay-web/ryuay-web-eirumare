@@ -698,6 +698,24 @@
    ],
    "related": [],
    "keeperNote": null
+  },
+  {
+   "id": "drops",
+   "name": "물방울",
+   "nameEn": null,
+   "category": "재화",
+   "status": "가칭",
+   "stages": [
+    {
+     "level": "fragment",
+     "text": "낚시와 발견으로 모이는 작은 빛의 물방울. 이르델이 기능을 되찾는 데 쓰인다.",
+     "unlock": "start"
+    }
+   ],
+   "related": [
+    "irdel"
+   ],
+   "keeperNote": null
   }
  ]
 }

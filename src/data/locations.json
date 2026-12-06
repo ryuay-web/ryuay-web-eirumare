@@ -1,0 +1,188 @@
+{
+ "version": 1,
+ "locations": [
+  {
+   "id": "ripple_colony",
+   "name": "잔물결 군락",
+   "glossaryId": "ripple_colony",
+   "backgroundKey": "bg_ripple_colony_tmp",
+   "environmentSound": "amb_ripple_colony",
+   "unlockCondition": {
+    "totalCatch": 0
+   },
+   "aquariumThemeId": "tank_ripple",
+   "rarityTable": {
+    "common": 65,
+    "uncommon": 23,
+    "rare": 9,
+    "epic": 2.5,
+    "legend": 0.45,
+    "mystery": 0.05
+   },
+   "speciesSpawnTable": [
+    {
+     "speciesId": "sunscale",
+     "weight": 10
+    },
+    {
+     "speciesId": "pebblecrab",
+     "weight": 10
+    },
+    {
+     "speciesId": "blossomslug",
+     "weight": 10
+    },
+    {
+     "speciesId": "lanternpuff",
+     "weight": 10
+    },
+    {
+     "speciesId": "leafdragon",
+     "weight": 10
+    },
+    {
+     "speciesId": "mirrorflounder",
+     "weight": 10
+    },
+    {
+     "speciesId": "mossturtle",
+     "weight": 10
+    },
+    {
+     "speciesId": "glasstail",
+     "weight": 10
+    },
+    {
+     "speciesId": "sunmanatee",
+     "weight": 10
+    },
+    {
+     "speciesId": "timecarp",
+     "weight": 10
+    }
+   ]
+  },
+  {
+   "id": "glass_coral",
+   "name": "유리산호 군락",
+   "glossaryId": "glass_coral",
+   "backgroundKey": "bg_glass_coral_tmp",
+   "environmentSound": "amb_glass_coral",
+   "unlockCondition": {
+    "totalCatch": 15
+   },
+   "aquariumThemeId": "tank_glass",
+   "rarityTable": {
+    "common": 65,
+    "uncommon": 23,
+    "rare": 9,
+    "epic": 2.5,
+    "legend": 0.45,
+    "mystery": 0.05
+   },
+   "speciesSpawnTable": [
+    {
+     "speciesId": "duskclown",
+     "weight": 10
+    },
+    {
+     "speciesId": "wisteriaanemone",
+     "weight": 10
+    },
+    {
+     "speciesId": "cottonurchin",
+     "weight": 10
+    },
+    {
+     "speciesId": "skytang",
+     "weight": 10
+    },
+    {
+     "speciesId": "crystalcray",
+     "weight": 10
+    },
+    {
+     "speciesId": "cloudsunfish",
+     "weight": 10
+    },
+    {
+     "speciesId": "coralwobbegong",
+     "weight": 10
+    },
+    {
+     "speciesId": "lighthouseangler",
+     "weight": 10
+    },
+    {
+     "speciesId": "rainbowdragon",
+     "weight": 10
+    },
+    {
+     "speciesId": "abysseye",
+     "weight": 10
+    }
+   ]
+  },
+  {
+   "id": "moonlight_reach",
+   "name": "월광 해역",
+   "glossaryId": "moonlight_reach",
+   "backgroundKey": "bg_moonlight_reach_tmp",
+   "environmentSound": "amb_moonlight_reach",
+   "unlockCondition": {
+    "totalCatch": 40
+   },
+   "aquariumThemeId": "tank_moon",
+   "rarityTable": {
+    "common": 65,
+    "uncommon": 23,
+    "rare": 9,
+    "epic": 2.5,
+    "legend": 0.45,
+    "mystery": 0.05
+   },
+   "speciesSpawnTable": [
+    {
+     "speciesId": "glowshrimp",
+     "weight": 10
+    },
+    {
+     "speciesId": "halfmoonsquid",
+     "weight": 10
+    },
+    {
+     "speciesId": "startipstar",
+     "weight": 10
+    },
+    {
+     "speciesId": "moonnautilus",
+     "weight": 10
+    },
+    {
+     "speciesId": "moonribbon",
+     "weight": 10
+    },
+    {
+     "speciesId": "moonjelly",
+     "weight": 10
+    },
+    {
+     "speciesId": "inkstaroctopus",
+     "weight": 10
+    },
+    {
+     "speciesId": "dreamray",
+     "weight": 10
+    },
+    {
+     "speciesId": "starlightwhale",
+     "weight": 10
+    },
+    {
+     "speciesId": "galaxywhale",
+     "weight": 10
+    }
+   ]
+  }
+ ]
+}

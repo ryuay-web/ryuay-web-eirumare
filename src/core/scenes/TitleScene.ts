@@ -29,17 +29,12 @@ export class TitleScene extends Phaser.Scene {
     ui.innerHTML = `
       <div class="title"><h1>EIRUMARE</h1><p>잊힌 바다의 마지막 관리자</p></div>
       <div class="tap">화면을 눌러 시작</div>
-      <div class="ver">개발 0단계 · 기반 구조</div>`;
-    const tap = () => {
-      if (ui.querySelector('.toast')) return;
-      const t = document.createElement('div');
-      t.className = 'toast';
-      t.textContent = '낚시는 1단계에서 열립니다.';
-      ui.appendChild(t);
-      setTimeout(() => t.remove(), 2200);
-    };
-    ui.addEventListener('pointerdown', tap);
-    this.input.on('pointerdown', tap);
+      <div class="ver">개발 1단계 · 낚시</div>`;
+    let gone = false;
+    const tap = () => { if (gone) return; gone = true; ui.innerHTML = ''; this.scene.start('Fishing'); };
+    ui.querySelector('.tap')?.addEventListener('pointerdown', tap);
+    ui.querySelector('.title')?.addEventListener('pointerdown', tap);
+    this.input.once('pointerdown', tap);
   }
 
   update(time: number, delta: number): void {

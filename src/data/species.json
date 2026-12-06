@@ -1,0 +1,1036 @@
+{
+ "version": 1,
+ "note": "2026-12-05 초안 30종 임시 배치(draft). 기초형↔잠재 발현형 로스터 확정 시 교체",
+ "species": [
+  {
+   "id": "sunscale",
+   "name": "햇비늘",
+   "status": "draft",
+   "description": "등 비늘에 햇빛을 담아 두는 작은 무리 물고기. 무리가 방향을 틀 때 한꺼번에 번쩍인다.",
+   "isFantasy": false,
+   "rarity": "common",
+   "habitatIds": [
+    "ripple_colony"
+   ],
+   "form": "basal",
+   "spriteKey": "tmp_sunscale",
+   "minLength": 6,
+   "maxLength": 14,
+   "minWeight": 4,
+   "maxWeight": 30,
+   "swimProfile": "school",
+   "availableVariants": [],
+   "spaceType": "tank",
+   "tmpArt": {
+    "shape": "fish",
+    "size": "small",
+    "L": 14,
+    "H": 3,
+    "tail": "fork",
+    "dorsal": "small",
+    "pal": {
+     "body": "#c9d2d6",
+     "back": "#6f8ea0",
+     "belly": "#f2f2e8",
+     "fin": "#d8d0a0c0"
+    }
+   }
+  },
+  {
+   "id": "pebblecrab",
+   "name": "조약게",
+   "status": "draft",
+   "description": "빈 껍데기 대신 속이 비치는 빛돌을 짊어진 작은 게. 놀라면 돌 속으로 숨는다.",
+   "isFantasy": false,
+   "rarity": "common",
+   "habitatIds": [
+    "ripple_colony"
+   ],
+   "form": "basal",
+   "spriteKey": "tmp_pebblecrab",
+   "minLength": 3,
+   "maxLength": 8,
+   "minWeight": 10,
+   "maxWeight": 60,
+   "swimProfile": "bottom",
+   "availableVariants": [],
+   "spaceType": "tank",
+   "tmpArt": {
+    "shape": "crust",
+    "size": "small",
+    "pal": {
+     "body": "#d07a48",
+     "back": "#9a5030",
+     "belly": "#f0b080",
+     "fin": "#e8c8a0",
+     "pat": "#bfe8ff"
+    }
+   }
+  },
+  {
+   "id": "blossomslug",
+   "name": "꽃갯민숭",
+   "status": "draft",
+   "description": "등의 아가미가 꽃잎처럼 피었다 접히는 갯민숭달팽이.",
+   "isFantasy": false,
+   "rarity": "common",
+   "habitatIds": [
+    "ripple_colony"
+   ],
+   "form": "basal",
+   "spriteKey": "tmp_blossomslug",
+   "minLength": 3,
+   "maxLength": 9,
+   "minWeight": 2,
+   "maxWeight": 15,
+   "swimProfile": "crawl",
+   "availableVariants": [],
+   "spaceType": "tank",
+   "tmpArt": {
+    "shape": "slug",
+    "size": "small",
+    "pal": {
+     "body": "#c890d8",
+     "back": "#8a58a8",
+     "belly": "#f0d0f0",
+     "fin": "#ffa8c8"
+    }
+   }
+  },
+  {
+   "id": "lanternpuff",
+   "name": "초롱복",
+   "status": "draft",
+   "description": "몸을 부풀리면 속이 초롱처럼 비치는 복어.",
+   "isFantasy": false,
+   "rarity": "uncommon",
+   "habitatIds": [
+    "ripple_colony"
+   ],
+   "form": "basal",
+   "spriteKey": "tmp_lanternpuff",
+   "minLength": 10,
+   "maxLength": 28,
+   "minWeight": 80,
+   "maxWeight": 700,
+   "swimProfile": "hover",
+   "availableVariants": [],
+   "spaceType": "tank",
+   "tmpArt": {
+    "shape": "puffer",
+    "size": "normal",
+    "R": 7,
+    "pal": {
+     "body": "#e0d090",
+     "back": "#a89a58",
+     "belly": "#f8f2d8",
+     "fin": "#f0e0a0c0",
+     "pat": "#8a6a30"
+    }
+   }
+  },
+  {
+   "id": "leafdragon",
+   "name": "잎새해룡",
+   "status": "draft",
+   "description": "몸 장식이 해초 잎처럼 자라 천천히 색이 바뀌는 해룡.",
+   "isFantasy": false,
+   "rarity": "uncommon",
+   "habitatIds": [
+    "ripple_colony"
+   ],
+   "form": "basal",
+   "spriteKey": "tmp_leafdragon",
+   "minLength": 10,
+   "maxLength": 30,
+   "minWeight": 5,
+   "maxWeight": 40,
+   "swimProfile": "hover",
+   "availableVariants": [],
+   "spaceType": "tank",
+   "tmpArt": {
+    "shape": "seahorse",
+    "size": "normal",
+    "pal": {
+     "body": "#8ab858",
+     "back": "#5a8a38",
+     "belly": "#c8e098",
+     "fin": "#b8e080b0"
+    }
+   }
+  },
+  {
+   "id": "mirrorflounder",
+   "name": "거울가자미",
+   "status": "draft",
+   "description": "윗면이 수면의 하늘을 비추는 가자미. 바닥에 누우면 모래와 구분되지 않는다.",
+   "isFantasy": false,
+   "rarity": "rare",
+   "habitatIds": [
+    "ripple_colony"
+   ],
+   "form": "basal",
+   "spriteKey": "tmp_mirrorflounder",
+   "minLength": 20,
+   "maxLength": 50,
+   "minWeight": 150,
+   "maxWeight": 1500,
+   "swimProfile": "bottom",
+   "availableVariants": [],
+   "spaceType": "tank",
+   "tmpArt": {
+    "shape": "fish",
+    "size": "normal",
+    "L": 24,
+    "H": 4,
+    "tail": "round",
+    "dorsal": "long",
+    "topK": 0.7,
+    "botK": 0.6,
+    "pat": "spots",
+    "pal": {
+     "body": "#c8b890",
+     "back": "#a89870",
+     "belly": "#e8e0c8",
+     "fin": "#b8a880",
+     "pat": "#8a7a58"
+    }
+   }
+  },
+  {
+   "id": "mossturtle",
+   "name": "이끼등거북",
+   "status": "draft",
+   "description": "등딱지 위에 작은 해초 정원이 자라는 거북.",
+   "isFantasy": false,
+   "rarity": "rare",
+   "habitatIds": [
+    "ripple_colony"
+   ],
+   "form": "basal",
+   "spriteKey": "tmp_mossturtle",
+   "minLength": 40,
+   "maxLength": 90,
+   "minWeight": 8000,
+   "maxWeight": 60000,
+   "swimProfile": "glide",
+   "availableVariants": [],
+   "spaceType": "tank",
+   "tmpArt": {
+    "shape": "turtle",
+    "size": "medium",
+    "pal": {
+     "body": "#7a9a68",
+     "back": "#4f6a48",
+     "belly": "#d8d0a0",
+     "fin": "#8aa878",
+     "pat": "#5f8a3a"
+    }
+   }
+  },
+  {
+   "id": "glasstail",
+   "name": "유리꼬리어",
+   "status": "draft",
+   "description": "몸이 유리처럼 비쳐 등뼈가 보이고, 긴 꼬리 안에서 빛이 굴절된다.",
+   "isFantasy": true,
+   "rarity": "epic",
+   "habitatIds": [
+    "ripple_colony"
+   ],
+   "form": "fantasy",
+   "spriteKey": "tmp_glasstail",
+   "minLength": 6,
+   "maxLength": 14,
+   "minWeight": 5,
+   "maxWeight": 40,
+   "swimProfile": "cruise",
+   "availableVariants": [],
+   "spaceType": "garden",
+   "tmpArt": {
+    "shape": "fish",
+    "size": "fantasy",
+    "L": 22,
+    "H": 4.4,
+    "tail": "veil",
+    "tailR": 0.42,
+    "dorsal": "small",
+    "pat": "glass",
+    "glow": "#c8f6ff",
+    "ol": "#6a8aa8",
+    "pal": {
+     "body": "#d4f4ff",
+     "back": "#b4e2f4",
+     "belly": "#eefcff",
+     "fin": "#bfefffa0",
+     "pat": "#7aa6c8",
+     "pat2": "#a8cce0"
+    }
+   }
+  },
+  {
+   "id": "sunmanatee",
+   "name": "볕바다소",
+   "status": "draft",
+   "description": "해초를 뜯을 때마다 등에서 볕가루가 떨어지는 커다란 바다소.",
+   "isFantasy": false,
+   "rarity": "legend",
+   "habitatIds": [
+    "ripple_colony"
+   ],
+   "form": "basal",
+   "spriteKey": "tmp_sunmanatee",
+   "minLength": 220,
+   "maxLength": 330,
+   "minWeight": 250000,
+   "maxWeight": 500000,
+   "swimProfile": "bottom",
+   "availableVariants": [],
+   "spaceType": "wild",
+   "tmpArt": {
+    "shape": "fish",
+    "size": "large",
+    "L": 40,
+    "H": 8,
+    "tail": "fan",
+    "dorsal": null,
+    "nose": 0.3,
+    "pal": {
+     "body": "#a8a0a0",
+     "back": "#787078",
+     "belly": "#d8d0c8",
+     "fin": "#989090"
+    }
+   }
+  },
+  {
+   "id": "timecarp",
+   "name": "시간의 잉어",
+   "status": "draft",
+   "description": "비늘마다 다른 시간대의 빛이 돌고, 지나간 자리에 잔상이 남는다.",
+   "isFantasy": true,
+   "rarity": "mystery",
+   "habitatIds": [
+    "ripple_colony"
+   ],
+   "form": "fantasy",
+   "spriteKey": "tmp_timecarp",
+   "minLength": 40,
+   "maxLength": 90,
+   "minWeight": 1500,
+   "maxWeight": 9000,
+   "swimProfile": "cruise",
+   "availableVariants": [],
+   "spaceType": "garden",
+   "tmpArt": {
+    "shape": "fish",
+    "size": "fantasy",
+    "L": 30,
+    "H": 7.4,
+    "tail": "veil",
+    "tailR": 0.32,
+    "dorsal": "long",
+    "pat": "rainbow",
+    "whisk": 3,
+    "glow": "#ffe8b0",
+    "pal": {
+     "body": "#f0e0c0",
+     "back": "#c8a878",
+     "belly": "#fff8e8",
+     "fin": "#f8e8c0c0"
+    }
+   }
+  },
+  {
+   "id": "duskclown",
+   "name": "노을동가리",
+   "status": "draft",
+   "description": "흰 띠 대신 노을빛 띠를 두른 동가리. 말미잘 촉수 사이에서 잔다.",
+   "isFantasy": false,
+   "rarity": "common",
+   "habitatIds": [
+    "glass_coral"
+   ],
+   "form": "basal",
+   "spriteKey": "tmp_duskclown",
+   "minLength": 5,
+   "maxLength": 11,
+   "minWeight": 4,
+   "maxWeight": 20,
+   "swimProfile": "hover",
+   "availableVariants": [],
+   "spaceType": "tank",
+   "tmpArt": {
+    "shape": "fish",
+    "size": "small",
+    "L": 16,
+    "H": 5,
+    "tail": "round",
+    "dorsal": "tall",
+    "pat": "bands",
+    "bands": [
+     0.1,
+     0.46,
+     0.78
+    ],
+    "pal": {
+     "body": "#ff8a3a",
+     "back": "#e0601c",
+     "belly": "#ffb070",
+     "fin": "#ff8a3a",
+     "pat": "#ffd8a8",
+     "pat2": "#3a1a2a"
+    }
+   }
+  },
+  {
+   "id": "wisteriaanemone",
+   "name": "등꽃말미잘",
+   "status": "draft",
+   "description": "촉수 끝 봉오리가 빛을 머금으면 등꽃처럼 피는 말미잘. 움직이지 않는다.",
+   "isFantasy": false,
+   "rarity": "common",
+   "habitatIds": [
+    "glass_coral"
+   ],
+   "form": "basal",
+   "spriteKey": "tmp_wisteriaanemone",
+   "minLength": 8,
+   "maxLength": 25,
+   "minWeight": 30,
+   "maxWeight": 300,
+   "swimProfile": "sessile",
+   "availableVariants": [],
+   "spaceType": "tank",
+   "tmpArt": {
+    "shape": "anemone",
+    "size": "normal",
+    "pal": {
+     "body": "#b890e0",
+     "back": "#8058b0",
+     "belly": "#e0c8f8",
+     "fin": "#f0d8ff",
+     "pat": "#ffe0f0"
+    }
+   }
+  },
+  {
+   "id": "cottonurchin",
+   "name": "솜가시성게",
+   "status": "draft",
+   "description": "가시 끝에 솜털 같은 빛이 맺혀 민들레처럼 보이는 성게.",
+   "isFantasy": false,
+   "rarity": "common",
+   "habitatIds": [
+    "glass_coral"
+   ],
+   "form": "basal",
+   "spriteKey": "tmp_cottonurchin",
+   "minLength": 4,
+   "maxLength": 10,
+   "minWeight": 30,
+   "maxWeight": 200,
+   "swimProfile": "crawl",
+   "availableVariants": [],
+   "spaceType": "tank",
+   "tmpArt": {
+    "shape": "urchin",
+    "size": "small",
+    "pal": {
+     "body": "#4a3a68",
+     "back": "#2e2448",
+     "belly": "#6a5a88",
+     "fin": "#f8f0ff",
+     "pat": "#c8b8f0"
+    }
+   }
+  },
+  {
+   "id": "skytang",
+   "name": "하늘탱",
+   "status": "draft",
+   "description": "몸의 흰 무늬가 구름처럼 천천히 흘러가는 탱.",
+   "isFantasy": false,
+   "rarity": "uncommon",
+   "habitatIds": [
+    "glass_coral"
+   ],
+   "form": "basal",
+   "spriteKey": "tmp_skytang",
+   "minLength": 12,
+   "maxLength": 30,
+   "minWeight": 80,
+   "maxWeight": 600,
+   "swimProfile": "cruise",
+   "availableVariants": [],
+   "spaceType": "tank",
+   "tmpArt": {
+    "shape": "fish",
+    "size": "normal",
+    "L": 20,
+    "H": 7,
+    "tail": "fork",
+    "dorsal": "long",
+    "pat": "clouds",
+    "nose": 0.5,
+    "pal": {
+     "body": "#3a7ae8",
+     "back": "#2a5ac0",
+     "belly": "#5a9af0",
+     "fin": "#1a3a8a",
+     "tail": "#ffd23a",
+     "pat": "#eaf4ff"
+    }
+   }
+  },
+  {
+   "id": "crystalcray",
+   "name": "수정가재",
+   "status": "draft",
+   "description": "갑각 마디가 수정처럼 비쳐 안쪽 빛이 보이는 가재.",
+   "isFantasy": false,
+   "rarity": "uncommon",
+   "habitatIds": [
+    "glass_coral"
+   ],
+   "form": "basal",
+   "spriteKey": "tmp_crystalcray",
+   "minLength": 15,
+   "maxLength": 35,
+   "minWeight": 200,
+   "maxWeight": 1200,
+   "swimProfile": "bottom",
+   "availableVariants": [],
+   "spaceType": "tank",
+   "tmpArt": {
+    "shape": "crust",
+    "size": "normal",
+    "long": true,
+    "pal": {
+     "body": "#9ad0e8",
+     "back": "#5a98b8",
+     "belly": "#d8f0f8",
+     "fin": "#c8e8f8",
+     "pat": "#ffffff"
+    }
+   }
+  },
+  {
+   "id": "cloudsunfish",
+   "name": "구름개복치",
+   "status": "draft",
+   "description": "구름 같은 몸으로 수면 가까이 떠서 볕을 쬐는 개복치.",
+   "isFantasy": false,
+   "rarity": "rare",
+   "habitatIds": [
+    "glass_coral"
+   ],
+   "form": "basal",
+   "spriteKey": "tmp_cloudsunfish",
+   "minLength": 80,
+   "maxLength": 180,
+   "minWeight": 50000,
+   "maxWeight": 250000,
+   "swimProfile": "surface",
+   "availableVariants": [],
+   "spaceType": "wild",
+   "tmpArt": {
+    "shape": "fish",
+    "size": "large",
+    "L": 26,
+    "H": 12,
+    "tail": "round",
+    "tailR": 0.12,
+    "dorsal": "tall",
+    "nose": 0.4,
+    "pal": {
+     "body": "#d8dce8",
+     "back": "#a8b0c8",
+     "belly": "#f4f6fa",
+     "fin": "#c0c8d8"
+    }
+   }
+  },
+  {
+   "id": "coralwobbegong",
+   "name": "산호수염상어",
+   "status": "draft",
+   "description": "무늬가 산호초와 같아 바닥에 누우면 산호가 되는 수염상어.",
+   "isFantasy": false,
+   "rarity": "rare",
+   "habitatIds": [
+    "glass_coral"
+   ],
+   "form": "basal",
+   "spriteKey": "tmp_coralwobbegong",
+   "minLength": 80,
+   "maxLength": 200,
+   "minWeight": 10000,
+   "maxWeight": 70000,
+   "swimProfile": "bottom",
+   "availableVariants": [],
+   "spaceType": "tank",
+   "tmpArt": {
+    "shape": "fish",
+    "size": "medium",
+    "L": 40,
+    "H": 5,
+    "tail": "fork",
+    "dorsal": "small",
+    "whisk": 4,
+    "pat": "blotch",
+    "pal": {
+     "body": "#c89a6a",
+     "back": "#9a6a48",
+     "belly": "#e8d0b0",
+     "fin": "#b08058",
+     "pat": "#7a4a30"
+    }
+   }
+  },
+  {
+   "id": "lighthouseangler",
+   "name": "등대아귀",
+   "status": "draft",
+   "description": "머리 초롱이 작은 등대처럼 회전 빛을 비추는 아귀. 심연 가장자리에서 올라왔다.",
+   "isFantasy": true,
+   "rarity": "epic",
+   "habitatIds": [
+    "glass_coral"
+   ],
+   "form": "fantasy",
+   "spriteKey": "tmp_lighthouseangler",
+   "minLength": 20,
+   "maxLength": 60,
+   "minWeight": 500,
+   "maxWeight": 5000,
+   "swimProfile": "hover",
+   "availableVariants": [],
+   "spaceType": "garden",
+   "tmpArt": {
+    "shape": "angler",
+    "size": "normal",
+    "R": 8,
+    "glow": "#ffe8a0",
+    "pal": {
+     "body": "#4a3a52",
+     "back": "#2e2438",
+     "belly": "#6a5a70",
+     "fin": "#5a4a62",
+     "pat": "#ffe8a0"
+    }
+   }
+  },
+  {
+   "id": "rainbowdragon",
+   "name": "무지개 용어",
+   "status": "draft",
+   "description": "유영 방향에 따라 비늘 몇 줄의 색이 진주빛 안에서 옮겨 간다.",
+   "isFantasy": true,
+   "rarity": "legend",
+   "habitatIds": [
+    "glass_coral"
+   ],
+   "form": "fantasy",
+   "spriteKey": "tmp_rainbowdragon",
+   "minLength": 60,
+   "maxLength": 150,
+   "minWeight": 2000,
+   "maxWeight": 12000,
+   "swimProfile": "cruise",
+   "availableVariants": [],
+   "spaceType": "wild",
+   "tmpArt": {
+    "shape": "eel",
+    "size": "fantasy",
+    "L": 38,
+    "H": 3.6,
+    "wave": 2.2,
+    "pat": "rainbow",
+    "crown": true,
+    "fins": true,
+    "glow": "#ffd8f0",
+    "ol": "#4a3a6a",
+    "pal": {
+     "body": "#ffd0e0",
+     "back": "#e0a0c0",
+     "belly": "#fff4f8",
+     "fin": "#ffe8a0",
+     "crown": "#ffe070"
+    }
+   }
+  },
+  {
+   "id": "abysseye",
+   "name": "심연의 눈",
+   "status": "draft",
+   "description": "눈꺼풀 같은 외투막에 싸인 커다란 눈. 주변에 어두운 파동이 퍼진다.",
+   "isFantasy": true,
+   "rarity": "mystery",
+   "habitatIds": [
+    "glass_coral"
+   ],
+   "form": "fantasy",
+   "spriteKey": "tmp_abysseye",
+   "minLength": 40,
+   "maxLength": 90,
+   "minWeight": 3000,
+   "maxWeight": 9000,
+   "swimProfile": "hover",
+   "availableVariants": [],
+   "spaceType": "wild",
+   "tmpArt": {
+    "shape": "eye",
+    "size": "fantasy",
+    "glow": "#9a7aff",
+    "pal": {
+     "body": "#3a2a52",
+     "back": "#241838",
+     "belly": "#5a4a72",
+     "fin": "#6a5a82",
+     "pat": "#ffd860"
+    }
+   }
+  },
+  {
+   "id": "glowshrimp",
+   "name": "반딧새우",
+   "status": "draft",
+   "description": "꼬리 발광기관이 무리와 박자를 맞춰 깜박이는 새우.",
+   "isFantasy": false,
+   "rarity": "common",
+   "habitatIds": [
+    "moonlight_reach"
+   ],
+   "form": "basal",
+   "spriteKey": "tmp_glowshrimp",
+   "minLength": 2,
+   "maxLength": 5,
+   "minWeight": 1,
+   "maxWeight": 4,
+   "swimProfile": "school",
+   "availableVariants": [],
+   "spaceType": "tank",
+   "tmpArt": {
+    "shape": "crust",
+    "size": "small",
+    "shrimp": true,
+    "glow": "#bfffd8",
+    "pal": {
+     "body": "#f0a8a0",
+     "back": "#c87870",
+     "belly": "#ffd8d0",
+     "fin": "#f8c8c0",
+     "pat": "#d8ffe8"
+    }
+   }
+  },
+  {
+   "id": "halfmoonsquid",
+   "name": "반달꼴뚜기",
+   "status": "draft",
+   "description": "반달 모양 지느러미의 꼴뚜기. 피부에 별자리 무늬가 떠올랐다 사라진다.",
+   "isFantasy": false,
+   "rarity": "common",
+   "habitatIds": [
+    "moonlight_reach"
+   ],
+   "form": "basal",
+   "spriteKey": "tmp_halfmoonsquid",
+   "minLength": 6,
+   "maxLength": 15,
+   "minWeight": 10,
+   "maxWeight": 60,
+   "swimProfile": "dart",
+   "availableVariants": [],
+   "spaceType": "tank",
+   "tmpArt": {
+    "shape": "squid",
+    "size": "small",
+    "pal": {
+     "body": "#a8b8e8",
+     "back": "#7088c8",
+     "belly": "#d8e0f8",
+     "fin": "#c8d8ff",
+     "pat": "#ffffff"
+    }
+   }
+  },
+  {
+   "id": "startipstar",
+   "name": "별끝불가사리",
+   "status": "draft",
+   "description": "밤이면 다섯 팔 끝이 차례로 깜박이는 불가사리.",
+   "isFantasy": false,
+   "rarity": "common",
+   "habitatIds": [
+    "moonlight_reach"
+   ],
+   "form": "basal",
+   "spriteKey": "tmp_startipstar",
+   "minLength": 5,
+   "maxLength": 14,
+   "minWeight": 20,
+   "maxWeight": 120,
+   "swimProfile": "crawl",
+   "availableVariants": [],
+   "spaceType": "tank",
+   "tmpArt": {
+    "shape": "star",
+    "size": "small",
+    "glow": "#fff0a0",
+    "pal": {
+     "body": "#e8a058",
+     "back": "#b87038",
+     "belly": "#f8c888",
+     "fin": "#fff0a0",
+     "pat": "#fff8d0"
+    }
+   }
+  },
+  {
+   "id": "moonnautilus",
+   "name": "달껍질앵무",
+   "status": "draft",
+   "description": "껍데기 격실마다 달빛이 고이는 앵무조개.",
+   "isFantasy": false,
+   "rarity": "uncommon",
+   "habitatIds": [
+    "moonlight_reach"
+   ],
+   "form": "basal",
+   "spriteKey": "tmp_moonnautilus",
+   "minLength": 10,
+   "maxLength": 22,
+   "minWeight": 200,
+   "maxWeight": 900,
+   "swimProfile": "float",
+   "availableVariants": [],
+   "spaceType": "tank",
+   "tmpArt": {
+    "shape": "shell",
+    "size": "normal",
+    "pal": {
+     "body": "#e8e0d0",
+     "back": "#b8a890",
+     "belly": "#fff8f0",
+     "fin": "#c8a8a0",
+     "pat": "#9a6a58"
+    }
+   }
+  },
+  {
+   "id": "moonribbon",
+   "name": "달리본",
+   "status": "draft",
+   "description": "은빛 리본 같은 긴 몸에 붉은 볏이 물결치는 물고기.",
+   "isFantasy": false,
+   "rarity": "uncommon",
+   "habitatIds": [
+    "moonlight_reach"
+   ],
+   "form": "basal",
+   "spriteKey": "tmp_moonribbon",
+   "minLength": 100,
+   "maxLength": 300,
+   "minWeight": 1000,
+   "maxWeight": 8000,
+   "swimProfile": "vertical",
+   "availableVariants": [],
+   "spaceType": "tank",
+   "tmpArt": {
+    "shape": "eel",
+    "size": "medium",
+    "L": 36,
+    "H": 2.6,
+    "wave": 2.0,
+    "fins": true,
+    "pal": {
+     "body": "#d8e0f0",
+     "back": "#a8b8d0",
+     "belly": "#f4f8ff",
+     "fin": "#e86a6a",
+     "crown": "#e86a6a"
+    }
+   }
+  },
+  {
+   "id": "moonjelly",
+   "name": "달의 해파리",
+   "status": "draft",
+   "description": "반달 갓 안에 달 모양 기관이 빛나고, 촉수 끝에서 달빛이 번진다.",
+   "isFantasy": true,
+   "rarity": "rare",
+   "habitatIds": [
+    "moonlight_reach"
+   ],
+   "form": "fantasy",
+   "spriteKey": "tmp_moonjelly",
+   "minLength": 4,
+   "maxLength": 12,
+   "minWeight": 5,
+   "maxWeight": 40,
+   "swimProfile": "float",
+   "availableVariants": [],
+   "spaceType": "garden",
+   "tmpArt": {
+    "shape": "jelly",
+    "size": "normal",
+    "R": 7,
+    "glow": "#d8e8ff",
+    "ol": "#5a6aa8",
+    "pal": {
+     "body": "#c8d8ffb4",
+     "back": "#a0b8f0c8",
+     "belly": "#e8f0ffb0",
+     "fin": "#d0e0ff96",
+     "pat": "#fff8d0"
+    }
+   }
+  },
+  {
+   "id": "inkstaroctopus",
+   "name": "먹물별문어",
+   "status": "draft",
+   "description": "먹물 대신 빛가루를 뿜어 잠깐 별무리를 만드는 문어.",
+   "isFantasy": false,
+   "rarity": "rare",
+   "habitatIds": [
+    "moonlight_reach"
+   ],
+   "form": "basal",
+   "spriteKey": "tmp_inkstaroctopus",
+   "minLength": 15,
+   "maxLength": 45,
+   "minWeight": 100,
+   "maxWeight": 900,
+   "swimProfile": "crawl",
+   "availableVariants": [],
+   "spaceType": "tank",
+   "tmpArt": {
+    "shape": "octo",
+    "size": "normal",
+    "pal": {
+     "body": "#8a6ab8",
+     "back": "#5a4888",
+     "belly": "#c0a8e0",
+     "fin": "#d8c8f0",
+     "pat": "#ffffff"
+    }
+   }
+  },
+  {
+   "id": "dreamray",
+   "name": "꿈빛가오리",
+   "status": "draft",
+   "description": "날개 끝이 깃털처럼 갈라진 가오리. 지나간 자리를 은은한 빛 입자로 물들인다.",
+   "isFantasy": true,
+   "rarity": "epic",
+   "habitatIds": [
+    "moonlight_reach"
+   ],
+   "form": "fantasy",
+   "spriteKey": "tmp_dreamray",
+   "minLength": 40,
+   "maxLength": 90,
+   "minWeight": 1000,
+   "maxWeight": 6000,
+   "swimProfile": "glide",
+   "availableVariants": [],
+   "spaceType": "garden",
+   "tmpArt": {
+    "shape": "ray",
+    "size": "fantasy",
+    "R": 13,
+    "glow": "#d6a8ff",
+    "pal": {
+     "body": "#8a6ad0",
+     "back": "#5e48a0",
+     "belly": "#c8b0f0",
+     "fin": "#e8c8ff",
+     "pat": "#ffd8ff"
+    }
+   }
+  },
+  {
+   "id": "starlightwhale",
+   "name": "별빛고래",
+   "status": "draft",
+   "description": "별 모양 발광점이 별자리처럼 박힌 작은 혹등고래. 지나간 자리에 별 입자를 남긴다.",
+   "isFantasy": true,
+   "rarity": "legend",
+   "habitatIds": [
+    "moonlight_reach"
+   ],
+   "form": "fantasy",
+   "spriteKey": "tmp_starlightwhale",
+   "minLength": 300,
+   "maxLength": 600,
+   "minWeight": 800000,
+   "maxWeight": 3000000,
+   "swimProfile": "glide",
+   "availableVariants": [],
+   "spaceType": "wild",
+   "tmpArt": {
+    "shape": "fish",
+    "size": "fantasy",
+    "L": 44,
+    "H": 9,
+    "tail": "fork",
+    "tailR": 0.22,
+    "dorsal": null,
+    "nose": 0.3,
+    "pat": "stars",
+    "glow": "#a8c8ff",
+    "pal": {
+     "body": "#2c3a78",
+     "back": "#1a2254",
+     "belly": "#a8c0ff",
+     "fin": "#2a3670",
+     "pat": "#ffffff",
+     "pat2": "#ffe68a"
+    }
+   }
+  },
+  {
+   "id": "galaxywhale",
+   "name": "은하 고래",
+   "status": "draft",
+   "description": "몸 뒤쪽이 성운처럼 풀어지고, 몸 안에서 별과 성운이 흐른다.",
+   "isFantasy": true,
+   "rarity": "mystery",
+   "habitatIds": [
+    "moonlight_reach"
+   ],
+   "form": "fantasy",
+   "spriteKey": "tmp_galaxywhale",
+   "minLength": 400,
+   "maxLength": 900,
+   "minWeight": 1000000,
+   "maxWeight": 5000000,
+   "swimProfile": "glide",
+   "availableVariants": [],
+   "spaceType": "wild",
+   "tmpArt": {
+    "shape": "fish",
+    "size": "fantasy",
+    "L": 44,
+    "H": 9,
+    "tail": "veil",
+    "tailR": 0.3,
+    "dorsal": null,
+    "nose": 0.3,
+    "pat": "nebula",
+    "glow": "#c8a8ff",
+    "pal": {
+     "body": "#3a2a78d0",
+     "back": "#24185ad0",
+     "belly": "#8a78d8d0",
+     "fin": "#6a58c0a0",
+     "pat": "#ffffff",
+     "pat2": "#ff9ae0"
+    }
+   }
+  }
+ ]
+}

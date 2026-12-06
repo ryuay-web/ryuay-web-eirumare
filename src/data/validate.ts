@@ -27,3 +27,29 @@ export function validateBalance(b: Balance): string[] {
   if (!(g.juvenile < g.growing && g.growing < g.adult && g.adult < g.complete)) errs.push('성장 단계 시간 순서 오류');
   return errs;
 }
+
+import type { LocationDefinition, SpeciesDefinition } from './index';
+import { RARITY_ORDER } from './index';
+
+/** 해역별 확률표 검증: 희귀도 합 100, 희귀도마다 종이 하나 이상, 존재하지 않는 종 참조 금지 */
+export function validateLocations(locs: LocationDefinition[], species: SpeciesDefinition[]): string[] {
+  const errs: string[] = [];
+  const byId = new Map(species.map((s) => [s.id, s]));
+  for (const loc of locs) {
+    const total = RARITY_ORDER.reduce((a, r) => a + (loc.rarityTable[r] ?? 0), 0);
+    if (Math.abs(total - 100) > 1e-9) errs.push(`${loc.id}: 희귀도 합 ${total}`);
+    for (const e of loc.speciesSpawnTable) {
+      if (!byId.has(e.speciesId)) errs.push(`${loc.id}: 없는 종 ${e.speciesId}`);
+      if (!(e.weight > 0)) errs.push(`${loc.id}: 가중치 0 이하 ${e.speciesId}`);
+    }
+    for (const r of RARITY_ORDER) {
+      if (!(loc.rarityTable[r] > 0)) continue;
+      const n = loc.speciesSpawnTable.filter((e) => byId.get(e.speciesId)?.rarity === r).length;
+      if (n === 0) errs.push(`${loc.id}: ${r} 희귀도에 종이 없음`);
+    }
+  }
+  for (const s of species) {
+    if (s.minLength > s.maxLength || s.minWeight > s.maxWeight) errs.push(`${s.id}: 크기 범위 오류`);
+  }
+  return errs;
+}

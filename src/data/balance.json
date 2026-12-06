@@ -1,30 +1,153 @@
 {
   "version": 1,
   "note": "초기 테스트 수치. docs/GAME_DESIGN.md 6·8·10·11절 기준",
-  "logicalSize": { "width": 360, "height": 640 },
+  "logicalSize": {
+    "width": 360,
+    "height": 640
+  },
   "fishing": {
     "baseCycleSec": 6,
     "minCycleSec": 3,
     "cycleDecayPerLevel": 0.94,
-    "revealSec": { "common": [0.5, 1.0], "legend": [2.0, 3.0], "mystery": [3.0, 4.0] }
+    "revealSec": {
+      "common": [
+        0.5,
+        0.8
+      ],
+      "uncommon": [
+        0.6,
+        0.9
+      ],
+      "rare": [
+        1.0,
+        1.4
+      ],
+      "epic": [
+        1.4,
+        1.8
+      ],
+      "legend": [
+        2.0,
+        3.0
+      ],
+      "mystery": [
+        3.0,
+        4.0
+      ]
+    },
+    "phaseSec": {
+      "cast": 0.8,
+      "bite": 0.6,
+      "reel": 1.0,
+      "minWait": 0.6
+    },
+    "completeHoldSec": {
+      "auto": 1.2,
+      "autoHighlight": 2.2
+    },
+    "autoStartDelaySec": 0.4
   },
   "rarity": [
-    { "id": "common", "weight": 65 },
-    { "id": "uncommon", "weight": 23 },
-    { "id": "rare", "weight": 9 },
-    { "id": "epic", "weight": 2.5 },
-    { "id": "legend", "weight": 0.45 },
-    { "id": "mystery", "weight": 0.05 }
+    {
+      "id": "common",
+      "weight": 65,
+      "name": "일반",
+      "color": "#d6dde6"
+    },
+    {
+      "id": "uncommon",
+      "weight": 23,
+      "name": "고급",
+      "color": "#6fdc8c"
+    },
+    {
+      "id": "rare",
+      "weight": 9,
+      "name": "희귀",
+      "color": "#5fb4ff"
+    },
+    {
+      "id": "epic",
+      "weight": 2.5,
+      "name": "영웅",
+      "color": "#b98cff"
+    },
+    {
+      "id": "legend",
+      "weight": 0.45,
+      "name": "전설",
+      "color": "#ffcf4a"
+    },
+    {
+      "id": "mystery",
+      "weight": 0.05,
+      "name": "미지",
+      "color": "#ff86d8"
+    }
   ],
   "variantTiers": [
-    { "id": "base", "weight": 90, "variants": [] },
-    { "id": "color", "weight": 8, "variants": ["albino", "melanin", "gold", "silver"] },
-    { "id": "pattern", "weight": 1.9, "variants": ["aurora", "translucent", "luminous"] },
-    { "id": "ultra", "weight": 0.1, "variants": ["prism"] }
+    {
+      "id": "base",
+      "weight": 90,
+      "variants": []
+    },
+    {
+      "id": "color",
+      "weight": 8,
+      "variants": [
+        "albino",
+        "melanin",
+        "gold",
+        "silver"
+      ]
+    },
+    {
+      "id": "pattern",
+      "weight": 1.9,
+      "variants": [
+        "aurora",
+        "translucent",
+        "luminous"
+      ]
+    },
+    {
+      "id": "ultra",
+      "weight": 0.1,
+      "variants": [
+        "prism"
+      ]
+    }
   ],
-  "rod": { "minLevel": 1, "maxLevel": 10, "costBase": 100, "costGrowth": 1.45, "rewardBase": 10, "rewardGrowth": 1.12, "successRate": 1 },
-  "offline": { "maxHours": 8 },
-  "growth": { "stagesMin": { "juvenile": 0, "growing": 30, "adult": 180, "complete": 720 } },
-  "aquarium": { "maxVisible": 20 },
-  "save": { "metaKey": "eirumare_meta_v1", "dbName": "eirumare", "backupPrefix": "EIRU1." }
+  "rod": {
+    "minLevel": 1,
+    "maxLevel": 10,
+    "costBase": 100,
+    "costGrowth": 1.45,
+    "rewardBase": 10,
+    "rewardGrowth": 1.12,
+    "successRate": 1
+  },
+  "offline": {
+    "maxHours": 8
+  },
+  "growth": {
+    "stagesMin": {
+      "juvenile": 0,
+      "growing": 30,
+      "adult": 180,
+      "complete": 720
+    }
+  },
+  "aquarium": {
+    "maxVisible": 20
+  },
+  "save": {
+    "metaKey": "eirumare_meta_v1",
+    "dbName": "eirumare",
+    "backupPrefix": "EIRU1.",
+    "recentEventIds": 200
+  },
+  "rewards": {
+    "newSpeciesBonus": 50
+  }
 }
